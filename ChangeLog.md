@@ -1,5 +1,9 @@
 ChangeLog:
 
+# v2.3.2.0:
+ * Messages timestamps are always rendering as time values #68
+ * Hide action bar and title bar while the web page is scrolling #67
+
 # v2.3.1.0:
 * Move address bar to the title on 10.3+ #66
 * Refresh button does not seem to work properly #64
